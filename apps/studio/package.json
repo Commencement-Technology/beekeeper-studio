@@ -156,7 +156,7 @@
     "babel-jest": "^29.7.0",
     "concurrently": "^8.2.2",
     "cross-env": "^7.0.3",
-    "electron": "31.7.3",
+    "electron": "35.7.5",
     "electron-builder": "~25.1.8",
     "esbuild": "^0.21.2",
     "esbuild-node-externals": "^1.13.1",
